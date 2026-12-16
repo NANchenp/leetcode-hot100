@@ -16,17 +16,17 @@
 ### 01. 哈希（Hash）
 | 题号 | 题目 | 难度 | 日期 | Python | C++ | 掌握度 | 下次复习 | 笔记 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
-| 1 | 两数之和 | 简单 | 2026-12-10 | ✅ | ✅ | 🟡 | 2026-12-13 | [notes.md](01_hash/0001_two_sum/notes.md) |
-| 49 | 字母异位词分组 | 中等 | 2026-12-11 | ✅ | ✅ | 🟡 | 2026-12-14 | [notes.md](01_hash/0049_group_anagrams/notes.md) |
-| 128 | 最长连续序列 | 中等 | 2026-12-12 | ✅ | ✅ | 🟡 | 2026-12-15 | [notes.md](01_hash/0128_longest_consecutive_sequence/notes.md) |
+| 1 | 两数之和 | 简单 | 2026-12-10 | ✅ | ✅ | 🟢 | - | [notes.md](01_hash/0001_two_sum/notes.md) |
+| 49 | 字母异位词分组 | 中等 | 2026-12-11 | ✅ | ✅ | 🟢 | - | [notes.md](01_hash/0049_group_anagrams/notes.md) |
+| 128 | 最长连续序列 | 中等 | 2026-12-12 | ✅ | ✅ | 🟡 | 2026-12-18 | [notes.md](01_hash/0128_longest_consecutive_sequence/notes.md) |
 
 ### 02. 双指针（Two Pointers）
 | 题号 | 题目 | 难度 | 日期 | Python | C++ | 掌握度 | 下次复习 | 笔记 |
 | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
 | 283 | 移动零 | 简单 | 2026-12-13 | ✅ | ✅ | 🟡 | 2026-12-16 | [notes.md](02_two_pointers/0283_move_zeroes/notes.md) |
-| 11 | 盛最多水的容器 | 中等 | - | ⬜ | ⬜ | - | - | - |
-| 15 | 三数之和 | 中等 | - | ⬜ | ⬜ | - | - | - |
-| 42 | 接雨水 | 困难 | - | ⬜ | ⬜ | - | - | - |
+| 11 | 盛最多水的容器 | 中等 | 2026-12-14 | ✅ | ✅ | 🟡 | 2026-12-17 | [notes.md](02_two_pointers/0011_container_with_most_water/notes.md) |
+| 15 | 三数之和 | 中等 | 2026-12-15 | ✅ | ✅ | 🟡 | 2026-12-18 | [notes.md](02_two_pointers/0015_3sum/notes.md) |
+| 42 | 接雨水 | 困难 | 2026-12-16 | ✅ | ✅ | 🟡 | 2026-12-19 | [notes.md](02_two_pointers/0042_trapping_rain_water/notes.md) |
 
 ### 03. 滑动窗口（Sliding Window）
 | 题号 | 题目 | 难度 | 日期 | Python | C++ | 掌握度 | 下次复习 | 笔记 |
